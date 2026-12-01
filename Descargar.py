@@ -5,7 +5,7 @@ import plotly.express as px
 from sklearn.impute import KNNImputer
 
 st.set_page_config(page_title="Data Cleaning Lab", layout="wide")
-st.title("🧹 Laboratorio de Preparación y Limpieza de Datos")
+st.title("🧹 Laboratorio de Preparación and Limpieza de Datos")
 
 uploaded = st.file_uploader("Cargue un archivo CSV", type=['csv'])
 
